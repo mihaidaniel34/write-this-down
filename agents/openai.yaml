@@ -1,0 +1,4 @@
+interface:
+  display_name: "Write This Down"
+  short_description: "Capture solved issues as durable human-readable markdown notes."
+  default_prompt: "Summarize what we just solved into a concise note and save it as an Obsidian-friendly markdown file."
